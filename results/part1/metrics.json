@@ -1,0 +1,590 @@
+{
+  "mamba": {
+    "kind": "mamba",
+    "parameters": 4846876,
+    "flops": {
+      "sequence_length": 512,
+      "flops_total": 5244063744,
+      "flops_per_token": 10242312.0,
+      "flops_matmul": 4828827648,
+      "flops_scan_elementwise": 415236096
+    },
+    "validation": {
+      "messages": 1153,
+      "seconds": 8.343216180801392,
+      "char_accuracy": 0.17889880515261736,
+      "word_accuracy": 0.0014963307748285211,
+      "precision": 0.17889880515261736,
+      "recall": 0.17889880515261736,
+      "f1": 0.17889880515261733,
+      "levenshtein_mean": 741.7016478751084,
+      "levenshtein_per_char": 0.8209303240880733,
+      "exact_match": 0.23330442324371206,
+      "accuracy_by_position": [
+        {
+          "from": 0,
+          "to": 32,
+          "chars": 26565,
+          "accuracy": 0.5270092226613966
+        },
+        {
+          "from": 32,
+          "to": 64,
+          "chars": 17379,
+          "accuracy": 0.1691696875539444
+        },
+        {
+          "from": 64,
+          "to": 128,
+          "chars": 33978,
+          "accuracy": 0.16981576314085584
+        },
+        {
+          "from": 128,
+          "to": 256,
+          "chars": 66381,
+          "accuracy": 0.17084707973667163
+        },
+        {
+          "from": 256,
+          "to": 512,
+          "chars": 125807,
+          "accuracy": 0.16927515956981726
+        },
+        {
+          "from": 512,
+          "to": 1024,
+          "chars": 215067,
+          "accuracy": 0.17047245742024578
+        },
+        {
+          "from": 1024,
+          "to": 2048,
+          "chars": 276603,
+          "accuracy": 0.17051875793104196
+        },
+        {
+          "from": 2048,
+          "to": 4096,
+          "chars": 216022,
+          "accuracy": 0.16907074279471535
+        },
+        {
+          "from": 4096,
+          "to": 1000000,
+          "chars": 63921,
+          "accuracy": 0.16683093193160306
+        }
+      ]
+    },
+    "test": {
+      "messages": 1318,
+      "seconds": 9.647101402282715,
+      "char_accuracy": 0.17888711199709173,
+      "word_accuracy": 0.0015169721547675463,
+      "precision": 0.17888711199709173,
+      "recall": 0.17888711199709173,
+      "f1": 0.17888711199709173,
+      "levenshtein_mean": 729.8657056145676,
+      "levenshtein_per_char": 0.8209038140214399,
+      "exact_match": 0.2283763277693475,
+      "accuracy_by_position": [
+        {
+          "from": 0,
+          "to": 32,
+          "chars": 30736,
+          "accuracy": 0.5204971369078605
+        },
+        {
+          "from": 32,
+          "to": 64,
+          "chars": 19777,
+          "accuracy": 0.16660767558274764
+        },
+        {
+          "from": 64,
+          "to": 128,
+          "chars": 38769,
+          "accuracy": 0.168897830741056
+        },
+        {
+          "from": 128,
+          "to": 256,
+          "chars": 76056,
+          "accuracy": 0.16929630798359105
+        },
+        {
+          "from": 256,
+          "to": 512,
+          "chars": 143978,
+          "accuracy": 0.16908138743419132
+        },
+        {
+          "from": 512,
+          "to": 1024,
+          "chars": 241459,
+          "accuracy": 0.17056725986606422
+        },
+        {
+          "from": 1024,
+          "to": 2048,
+          "chars": 320681,
+          "accuracy": 0.16937080774975755
+        },
+        {
+          "from": 2048,
+          "to": 4096,
+          "chars": 215292,
+          "accuracy": 0.16995522360329227
+        },
+        {
+          "from": 4096,
+          "to": 1000000,
+          "chars": 85086,
+          "accuracy": 0.17013374703241427
+        }
+      ]
+    }
+  },
+  "hybrid": {
+    "kind": "hybrid",
+    "parameters": 4964636,
+    "flops": {
+      "sequence_length": 512,
+      "flops_total": 5703327744,
+      "flops_per_token": 11139312.0,
+      "flops_matmul": 5552332800,
+      "flops_scan_elementwise": 150994944
+    },
+    "validation": {
+      "messages": 1153,
+      "seconds": 9.34273362159729,
+      "char_accuracy": 0.17817884408811172,
+      "word_accuracy": 0.0014262168842661507,
+      "precision": 0.17817884408811172,
+      "recall": 0.17817884408811172,
+      "f1": 0.17817884408811172,
+      "levenshtein_mean": 742.307025151778,
+      "levenshtein_per_char": 0.8216003678521066,
+      "exact_match": 0.23156981786643538,
+      "accuracy_by_position": [
+        {
+          "from": 0,
+          "to": 32,
+          "chars": 26565,
+          "accuracy": 0.49858836815358554
+        },
+        {
+          "from": 32,
+          "to": 64,
+          "chars": 17379,
+          "accuracy": 0.16945739110420624
+        },
+        {
+          "from": 64,
+          "to": 128,
+          "chars": 33978,
+          "accuracy": 0.16981576314085584
+        },
+        {
+          "from": 128,
+          "to": 256,
+          "chars": 66381,
+          "accuracy": 0.17084707973667163
+        },
+        {
+          "from": 256,
+          "to": 512,
+          "chars": 125807,
+          "accuracy": 0.16927515956981726
+        },
+        {
+          "from": 512,
+          "to": 1024,
+          "chars": 215067,
+          "accuracy": 0.17047245742024578
+        },
+        {
+          "from": 1024,
+          "to": 2048,
+          "chars": 276603,
+          "accuracy": 0.17051875793104196
+        },
+        {
+          "from": 2048,
+          "to": 4096,
+          "chars": 216022,
+          "accuracy": 0.16907074279471535
+        },
+        {
+          "from": 4096,
+          "to": 1000000,
+          "chars": 63921,
+          "accuracy": 0.16683093193160306
+        }
+      ]
+    },
+    "test": {
+      "messages": 1318,
+      "seconds": 10.566799640655518,
+      "char_accuracy": 0.17826415686863498,
+      "word_accuracy": 0.0014207730702464492,
+      "precision": 0.17826415686863498,
+      "recall": 0.17826415686863498,
+      "f1": 0.17826415686863495,
+      "levenshtein_mean": 730.4203338391502,
+      "levenshtein_per_char": 0.8215276225130863,
+      "exact_match": 0.22154779969650987,
+      "accuracy_by_position": [
+        {
+          "from": 0,
+          "to": 32,
+          "chars": 30736,
+          "accuracy": 0.4968440916189485
+        },
+        {
+          "from": 32,
+          "to": 64,
+          "chars": 19777,
+          "accuracy": 0.1664559842240987
+        },
+        {
+          "from": 64,
+          "to": 128,
+          "chars": 38769,
+          "accuracy": 0.168897830741056
+        },
+        {
+          "from": 128,
+          "to": 256,
+          "chars": 76056,
+          "accuracy": 0.16929630798359105
+        },
+        {
+          "from": 256,
+          "to": 512,
+          "chars": 143978,
+          "accuracy": 0.16908138743419132
+        },
+        {
+          "from": 512,
+          "to": 1024,
+          "chars": 241459,
+          "accuracy": 0.17056725986606422
+        },
+        {
+          "from": 1024,
+          "to": 2048,
+          "chars": 320681,
+          "accuracy": 0.16937080774975755
+        },
+        {
+          "from": 2048,
+          "to": 4096,
+          "chars": 215292,
+          "accuracy": 0.16995522360329227
+        },
+        {
+          "from": 4096,
+          "to": 1000000,
+          "chars": 85086,
+          "accuracy": 0.17013374703241427
+        }
+      ]
+    }
+  },
+  "deltanet": {
+    "kind": "deltanet",
+    "parameters": 4804508,
+    "flops": {
+      "sequence_length": 512,
+      "flops_total": 5694926848,
+      "flops_per_token": 11122904.0,
+      "flops_matmul": 5694926848,
+      "flops_scan_elementwise": 0
+    },
+    "validation": {
+      "messages": 1153,
+      "seconds": 9.253316402435303,
+      "char_accuracy": 0.17763167367908744,
+      "word_accuracy": 0.0013567492443606465,
+      "precision": 0.17763167367908744,
+      "recall": 0.17763167367908744,
+      "f1": 0.17763167367908744,
+      "levenshtein_mean": 742.8386816999133,
+      "levenshtein_per_char": 0.8221888160288292,
+      "exact_match": 0.22289679098005205,
+      "accuracy_by_position": [
+        {
+          "from": 0,
+          "to": 32,
+          "chars": 26565,
+          "accuracy": 0.47716920760399023
+        },
+        {
+          "from": 32,
+          "to": 64,
+          "chars": 17379,
+          "accuracy": 0.16939985039415387
+        },
+        {
+          "from": 64,
+          "to": 128,
+          "chars": 33978,
+          "accuracy": 0.16981576314085584
+        },
+        {
+          "from": 128,
+          "to": 256,
+          "chars": 66381,
+          "accuracy": 0.17084707973667163
+        },
+        {
+          "from": 256,
+          "to": 512,
+          "chars": 125807,
+          "accuracy": 0.16927515956981726
+        },
+        {
+          "from": 512,
+          "to": 1024,
+          "chars": 215067,
+          "accuracy": 0.17047245742024578
+        },
+        {
+          "from": 1024,
+          "to": 2048,
+          "chars": 276603,
+          "accuracy": 0.17051875793104196
+        },
+        {
+          "from": 2048,
+          "to": 4096,
+          "chars": 216022,
+          "accuracy": 0.16907074279471535
+        },
+        {
+          "from": 4096,
+          "to": 1000000,
+          "chars": 63921,
+          "accuracy": 0.16683093193160306
+        }
+      ]
+    },
+    "test": {
+      "messages": 1318,
+      "seconds": 11.06868577003479,
+      "char_accuracy": 0.17764546855612656,
+      "word_accuracy": 0.001338855861664814,
+      "precision": 0.17764546855612656,
+      "recall": 0.17764546855612656,
+      "f1": 0.17764546855612656,
+      "levenshtein_mean": 730.9635811836115,
+      "levenshtein_per_char": 0.8221386305568877,
+      "exact_match": 0.212443095599393,
+      "accuracy_by_position": [
+        {
+          "from": 0,
+          "to": 32,
+          "chars": 30736,
+          "accuracy": 0.47315851119208746
+        },
+        {
+          "from": 32,
+          "to": 64,
+          "chars": 19777,
+          "accuracy": 0.16660767558274764
+        },
+        {
+          "from": 64,
+          "to": 128,
+          "chars": 38769,
+          "accuracy": 0.168897830741056
+        },
+        {
+          "from": 128,
+          "to": 256,
+          "chars": 76056,
+          "accuracy": 0.16929630798359105
+        },
+        {
+          "from": 256,
+          "to": 512,
+          "chars": 143978,
+          "accuracy": 0.16908138743419132
+        },
+        {
+          "from": 512,
+          "to": 1024,
+          "chars": 241459,
+          "accuracy": 0.17056725986606422
+        },
+        {
+          "from": 1024,
+          "to": 2048,
+          "chars": 320681,
+          "accuracy": 0.16937080774975755
+        },
+        {
+          "from": 2048,
+          "to": 4096,
+          "chars": 215292,
+          "accuracy": 0.16995522360329227
+        },
+        {
+          "from": 4096,
+          "to": 1000000,
+          "chars": 85086,
+          "accuracy": 0.17013374703241427
+        }
+      ]
+    }
+  },
+  "transformer": {
+    "kind": "transformer",
+    "parameters": 4774940,
+    "flops": {
+      "sequence_length": 512,
+      "flops_total": 6474956800,
+      "flops_per_token": 12646400.0,
+      "flops_matmul": 6474956800,
+      "flops_scan_elementwise": 0
+    },
+    "validation": {
+      "messages": 1153,
+      "seconds": 20.743247270584106,
+      "char_accuracy": 0.17747616208915423,
+      "word_accuracy": 0.0013135386712386486,
+      "precision": 0.17747616208915423,
+      "recall": 0.17747616208915423,
+      "f1": 0.17747616208915423,
+      "levenshtein_mean": 743.0303555941024,
+      "levenshtein_per_char": 0.8224009645558368,
+      "exact_match": 0.2194275802254987,
+      "accuracy_by_position": [
+        {
+          "from": 0,
+          "to": 32,
+          "chars": 26565,
+          "accuracy": 0.4710333145115754
+        },
+        {
+          "from": 32,
+          "to": 64,
+          "chars": 17379,
+          "accuracy": 0.16945739110420624
+        },
+        {
+          "from": 64,
+          "to": 128,
+          "chars": 33978,
+          "accuracy": 0.16981576314085584
+        },
+        {
+          "from": 128,
+          "to": 256,
+          "chars": 66381,
+          "accuracy": 0.17084707973667163
+        },
+        {
+          "from": 256,
+          "to": 512,
+          "chars": 125807,
+          "accuracy": 0.16927515956981726
+        },
+        {
+          "from": 512,
+          "to": 1024,
+          "chars": 215067,
+          "accuracy": 0.17047245742024578
+        },
+        {
+          "from": 1024,
+          "to": 2048,
+          "chars": 276603,
+          "accuracy": 0.17051875793104196
+        },
+        {
+          "from": 2048,
+          "to": 4096,
+          "chars": 216022,
+          "accuracy": 0.16907074279471535
+        },
+        {
+          "from": 4096,
+          "to": 1000000,
+          "chars": 63921,
+          "accuracy": 0.16683093193160306
+        }
+      ]
+    },
+    "test": {
+      "messages": 1318,
+      "seconds": 23.7160747051239,
+      "char_accuracy": 0.1775285577991422,
+      "word_accuracy": 0.0013376130041199172,
+      "precision": 0.1775285577991422,
+      "recall": 0.1775285577991422,
+      "f1": 0.1775285577991422,
+      "levenshtein_mean": 731.1009104704098,
+      "levenshtein_per_char": 0.8222930892942174,
+      "exact_match": 0.21320182094081944,
+      "accuracy_by_position": [
+        {
+          "from": 0,
+          "to": 32,
+          "chars": 30736,
+          "accuracy": 0.4689614783966684
+        },
+        {
+          "from": 32,
+          "to": 64,
+          "chars": 19777,
+          "accuracy": 0.16620316529301715
+        },
+        {
+          "from": 64,
+          "to": 128,
+          "chars": 38769,
+          "accuracy": 0.168897830741056
+        },
+        {
+          "from": 128,
+          "to": 256,
+          "chars": 76056,
+          "accuracy": 0.16929630798359105
+        },
+        {
+          "from": 256,
+          "to": 512,
+          "chars": 143978,
+          "accuracy": 0.16908138743419132
+        },
+        {
+          "from": 512,
+          "to": 1024,
+          "chars": 241459,
+          "accuracy": 0.17056725986606422
+        },
+        {
+          "from": 1024,
+          "to": 2048,
+          "chars": 320681,
+          "accuracy": 0.16937080774975755
+        },
+        {
+          "from": 2048,
+          "to": 4096,
+          "chars": 215292,
+          "accuracy": 0.16995522360329227
+        },
+        {
+          "from": 4096,
+          "to": 1000000,
+          "chars": 85086,
+          "accuracy": 0.17013374703241427
+        }
+      ]
+    }
+  }
+}
