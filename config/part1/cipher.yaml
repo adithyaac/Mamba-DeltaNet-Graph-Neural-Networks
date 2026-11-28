@@ -1,0 +1,62 @@
+roll_number: "2023101024"
+data_root: data/part1/data_new
+heldout_root: data/part1
+heldout_split: heldout
+cache_dir: data/part1/cache
+checkpoint_dir: models/part1
+output_dir: output/part1
+results_dir: results/part1
+log_dir: logs/part1
+wandb_project: anlp-a3-cipher
+
+seed: 0
+window: 512
+token_budget: 32768
+bucket_boundaries: [32, 64, 128, 256]
+max_steps: 3000
+warmup_steps: 150
+lr: 0.002
+min_lr: 0.0002
+weight_decay: 0.1
+grad_clip: 1.0
+log_every: 50
+eval_every: 250
+eval_batch_size: 128
+
+infer_token_budget: 65536
+flops_length: 512
+position_edges: [0, 32, 64, 128, 256, 512, 1024, 2048, 4096, 1000000]
+
+final_model: mamba   # best validation char accuracy (0.2090)
+hf_repos:
+  transformer: Adi-AI/anlp-a3-cipher-transformer
+  mamba: Adi-AI/anlp-a3-cipher-mamba
+  deltanet: Adi-AI/anlp-a3-cipher-deltanet
+  hybrid: Adi-AI/anlp-a3-cipher-hybrid
+
+model_defaults:
+  dim: 256
+  dropout: 0.0
+  heads: 4
+  state: 16
+  expand: 2
+  conv: 4
+  chunk: 64
+  scan_chunk: 64
+  scan: triton
+
+models:
+  mamba:
+    kind: mamba
+    layers: 11
+    grad_checkpoint: true
+  hybrid:
+    kind: hybrid
+    layers: 4
+    grad_checkpoint: true
+  deltanet:
+    kind: deltanet
+    layers: 6
+  transformer:
+    kind: transformer
+    layers: 6

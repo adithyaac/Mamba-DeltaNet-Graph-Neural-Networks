@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/../.."
+uv run python -m src.part1.infer --config config/part1/cipher.yaml "$@"
