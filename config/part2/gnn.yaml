@@ -1,0 +1,35 @@
+dataset: gossipcop
+data_root: data/part2
+output_dir: output/part2
+results_dir: results/part2
+log_dir: logs/part2
+wandb_project: anlp-a3-part2
+
+seeds: [0, 1, 2, 3, 4]
+max_epochs: 1000
+patience: 100
+batch_size: 128
+eval_batch_size: 256
+lr: 0.001
+weight_decay: 0.0001
+hidden: 128
+dropout: 0.3
+num_layers: 2
+gat_heads: 4
+bigcn_drop_edge: 0.2
+
+tuning:
+  seeds: [100, 101, 102]
+  grid:
+    lr: [0.001, 0.0003]
+    dropout: [0.3, 0.5]
+
+tuned_overrides: config/part2/tuned.yaml
+
+architecture:
+  feature: bert
+  models: [mlp, gcn, sage, gat, bigcn]
+
+ablation:
+  model: sage
+  features: [profile, spacy, bert, content]
