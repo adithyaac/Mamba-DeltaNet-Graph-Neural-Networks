@@ -1,0 +1,15 @@
+mlp:
+  lr: 0.0003
+  dropout: 0.5
+gcn:
+  lr: 0.001
+  dropout: 0.3
+sage:
+  lr: 0.001
+  dropout: 0.3
+gat:
+  lr: 0.001
+  dropout: 0.3
+bigcn:
+  lr: 0.001
+  dropout: 0.3

@@ -1,0 +1,597 @@
+{
+  "mlp": {
+    "best": {
+      "params": {
+        "lr": 0.0003,
+        "dropout": 0.5
+      },
+      "val_f1_mean": 0.7878352161726728,
+      "val_f1_std": 0.003080270241630333,
+      "best_epochs": [
+        68,
+        69,
+        55
+      ],
+      "stopped_epochs": [
+        168,
+        169,
+        155
+      ],
+      "hit_epoch_limit": [
+        false,
+        false,
+        false
+      ]
+    },
+    "trials": [
+      {
+        "params": {
+          "lr": 0.001,
+          "dropout": 0.3
+        },
+        "val_f1_mean": 0.7841044817770833,
+        "val_f1_std": 0.0017075630754367016,
+        "best_epochs": [
+          19,
+          47,
+          43
+        ],
+        "stopped_epochs": [
+          119,
+          147,
+          143
+        ],
+        "hit_epoch_limit": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "params": {
+          "lr": 0.001,
+          "dropout": 0.5
+        },
+        "val_f1_mean": 0.783718699736081,
+        "val_f1_std": 0.0013247202728231859,
+        "best_epochs": [
+          60,
+          102,
+          44
+        ],
+        "stopped_epochs": [
+          160,
+          202,
+          144
+        ],
+        "hit_epoch_limit": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "params": {
+          "lr": 0.0003,
+          "dropout": 0.3
+        },
+        "val_f1_mean": 0.7853207923282004,
+        "val_f1_std": 0.0029554345427913703,
+        "best_epochs": [
+          46,
+          40,
+          52
+        ],
+        "stopped_epochs": [
+          146,
+          140,
+          152
+        ],
+        "hit_epoch_limit": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "params": {
+          "lr": 0.0003,
+          "dropout": 0.5
+        },
+        "val_f1_mean": 0.7878352161726728,
+        "val_f1_std": 0.003080270241630333,
+        "best_epochs": [
+          68,
+          69,
+          55
+        ],
+        "stopped_epochs": [
+          168,
+          169,
+          155
+        ],
+        "hit_epoch_limit": [
+          false,
+          false,
+          false
+        ]
+      }
+    ]
+  },
+  "gcn": {
+    "best": {
+      "params": {
+        "lr": 0.001,
+        "dropout": 0.3
+      },
+      "val_f1_mean": 0.9529376816381134,
+      "val_f1_std": 0.006238239649991017,
+      "best_epochs": [
+        113,
+        329,
+        162
+      ],
+      "stopped_epochs": [
+        213,
+        429,
+        262
+      ],
+      "hit_epoch_limit": [
+        false,
+        false,
+        false
+      ]
+    },
+    "trials": [
+      {
+        "params": {
+          "lr": 0.001,
+          "dropout": 0.3
+        },
+        "val_f1_mean": 0.9529376816381134,
+        "val_f1_std": 0.006238239649991017,
+        "best_epochs": [
+          113,
+          329,
+          162
+        ],
+        "stopped_epochs": [
+          213,
+          429,
+          262
+        ],
+        "hit_epoch_limit": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "params": {
+          "lr": 0.001,
+          "dropout": 0.5
+        },
+        "val_f1_mean": 0.9321025060198306,
+        "val_f1_std": 0.0030340273058317027,
+        "best_epochs": [
+          31,
+          79,
+          66
+        ],
+        "stopped_epochs": [
+          131,
+          179,
+          166
+        ],
+        "hit_epoch_limit": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "params": {
+          "lr": 0.0003,
+          "dropout": 0.3
+        },
+        "val_f1_mean": 0.9380446802136356,
+        "val_f1_std": 0.0020391813575325736,
+        "best_epochs": [
+          52,
+          193,
+          142
+        ],
+        "stopped_epochs": [
+          152,
+          293,
+          242
+        ],
+        "hit_epoch_limit": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "params": {
+          "lr": 0.0003,
+          "dropout": 0.5
+        },
+        "val_f1_mean": 0.92665810868635,
+        "val_f1_std": 0.00029645713437211063,
+        "best_epochs": [
+          48,
+          45,
+          58
+        ],
+        "stopped_epochs": [
+          148,
+          145,
+          158
+        ],
+        "hit_epoch_limit": [
+          false,
+          false,
+          false
+        ]
+      }
+    ]
+  },
+  "sage": {
+    "best": {
+      "params": {
+        "lr": 0.001,
+        "dropout": 0.3
+      },
+      "val_f1_mean": 0.9345827687479575,
+      "val_f1_std": 0.006096414853055501,
+      "best_epochs": [
+        185,
+        89,
+        199
+      ],
+      "stopped_epochs": [
+        285,
+        189,
+        299
+      ],
+      "hit_epoch_limit": [
+        false,
+        false,
+        false
+      ]
+    },
+    "trials": [
+      {
+        "params": {
+          "lr": 0.001,
+          "dropout": 0.3
+        },
+        "val_f1_mean": 0.9345827687479575,
+        "val_f1_std": 0.006096414853055501,
+        "best_epochs": [
+          185,
+          89,
+          199
+        ],
+        "stopped_epochs": [
+          285,
+          189,
+          299
+        ],
+        "hit_epoch_limit": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "params": {
+          "lr": 0.001,
+          "dropout": 0.5
+        },
+        "val_f1_mean": 0.8921759136152759,
+        "val_f1_std": 0.0037926155415563627,
+        "best_epochs": [
+          111,
+          35,
+          164
+        ],
+        "stopped_epochs": [
+          211,
+          135,
+          264
+        ],
+        "hit_epoch_limit": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "params": {
+          "lr": 0.0003,
+          "dropout": 0.3
+        },
+        "val_f1_mean": 0.9329518505216262,
+        "val_f1_std": 0.00650083472806246,
+        "best_epochs": [
+          125,
+          344,
+          163
+        ],
+        "stopped_epochs": [
+          225,
+          444,
+          263
+        ],
+        "hit_epoch_limit": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "params": {
+          "lr": 0.0003,
+          "dropout": 0.5
+        },
+        "val_f1_mean": 0.8962358037700504,
+        "val_f1_std": 0.002691231804309026,
+        "best_epochs": [
+          309,
+          395,
+          120
+        ],
+        "stopped_epochs": [
+          409,
+          495,
+          220
+        ],
+        "hit_epoch_limit": [
+          false,
+          false,
+          false
+        ]
+      }
+    ]
+  },
+  "gat": {
+    "best": {
+      "params": {
+        "lr": 0.001,
+        "dropout": 0.3
+      },
+      "val_f1_mean": 0.9512069466949188,
+      "val_f1_std": 0.00362719173872762,
+      "best_epochs": [
+        152,
+        182,
+        204
+      ],
+      "stopped_epochs": [
+        252,
+        282,
+        304
+      ],
+      "hit_epoch_limit": [
+        false,
+        false,
+        false
+      ]
+    },
+    "trials": [
+      {
+        "params": {
+          "lr": 0.001,
+          "dropout": 0.3
+        },
+        "val_f1_mean": 0.9512069466949188,
+        "val_f1_std": 0.00362719173872762,
+        "best_epochs": [
+          152,
+          182,
+          204
+        ],
+        "stopped_epochs": [
+          252,
+          282,
+          304
+        ],
+        "hit_epoch_limit": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "params": {
+          "lr": 0.001,
+          "dropout": 0.5
+        },
+        "val_f1_mean": 0.8777155650039603,
+        "val_f1_std": 0.029169195829721065,
+        "best_epochs": [
+          86,
+          64,
+          89
+        ],
+        "stopped_epochs": [
+          186,
+          164,
+          189
+        ],
+        "hit_epoch_limit": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "params": {
+          "lr": 0.0003,
+          "dropout": 0.3
+        },
+        "val_f1_mean": 0.9159269612208952,
+        "val_f1_std": 0.01588516473777348,
+        "best_epochs": [
+          73,
+          125,
+          114
+        ],
+        "stopped_epochs": [
+          173,
+          225,
+          214
+        ],
+        "hit_epoch_limit": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "params": {
+          "lr": 0.0003,
+          "dropout": 0.5
+        },
+        "val_f1_mean": 0.8059716049613114,
+        "val_f1_std": 0.008727781814667514,
+        "best_epochs": [
+          124,
+          374,
+          227
+        ],
+        "stopped_epochs": [
+          224,
+          474,
+          327
+        ],
+        "hit_epoch_limit": [
+          false,
+          false,
+          false
+        ]
+      }
+    ]
+  },
+  "bigcn": {
+    "best": {
+      "params": {
+        "lr": 0.0003,
+        "dropout": 0.5
+      },
+      "val_f1_mean": 0.9403656207204505,
+      "val_f1_std": 0.0024041542077321894,
+      "best_epochs": [
+        44,
+        51,
+        52
+      ],
+      "stopped_epochs": [
+        144,
+        151,
+        152
+      ],
+      "hit_epoch_limit": [
+        false,
+        false,
+        false
+      ]
+    },
+    "trials": [
+      {
+        "params": {
+          "lr": 0.001,
+          "dropout": 0.3
+        },
+        "val_f1_mean": 0.9391303155526378,
+        "val_f1_std": 0.003013913927240151,
+        "best_epochs": [
+          89,
+          27,
+          20
+        ],
+        "stopped_epochs": [
+          189,
+          127,
+          120
+        ],
+        "hit_epoch_limit": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "params": {
+          "lr": 0.001,
+          "dropout": 0.5
+        },
+        "val_f1_mean": 0.9390620538184397,
+        "val_f1_std": 0.0015022300164347663,
+        "best_epochs": [
+          34,
+          26,
+          20
+        ],
+        "stopped_epochs": [
+          134,
+          126,
+          120
+        ],
+        "hit_epoch_limit": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "params": {
+          "lr": 0.0003,
+          "dropout": 0.3
+        },
+        "val_f1_mean": 0.9377859850635367,
+        "val_f1_std": 0.0030570087939593158,
+        "best_epochs": [
+          44,
+          34,
+          43
+        ],
+        "stopped_epochs": [
+          144,
+          134,
+          143
+        ],
+        "hit_epoch_limit": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "params": {
+          "lr": 0.0003,
+          "dropout": 0.5
+        },
+        "val_f1_mean": 0.9403656207204505,
+        "val_f1_std": 0.0024041542077321894,
+        "best_epochs": [
+          44,
+          51,
+          52
+        ],
+        "stopped_epochs": [
+          144,
+          151,
+          152
+        ],
+        "hit_epoch_limit": [
+          false,
+          false,
+          false
+        ]
+      }
+    ]
+  }
+}
